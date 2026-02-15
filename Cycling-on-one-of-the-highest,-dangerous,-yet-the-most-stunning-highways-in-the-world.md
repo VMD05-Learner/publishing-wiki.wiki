@@ -3,6 +3,8 @@
 “Though the road’s been rocky it sure feels good to me.” ― Bob Marley
 
 ***
+![The Himalays](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*5f5MXVw5CnBiWKWR6se6Yg.jpeg)
+
 # Why Manali to Leh
 
 What makes us travel and explore new horizons in life? What motivates us to be adventurous and tests the limits of our human spirit? Different people will answer these questions differently based on their lives’ current circumstances. We also had similar questions in mind when we planned our first unassisted bicycling expedition. When I say unassisted that means we did not take any support vehicle with us, stayed at roadside tents/dhabas, and took bare minimum cycle maintenance kit with us.
