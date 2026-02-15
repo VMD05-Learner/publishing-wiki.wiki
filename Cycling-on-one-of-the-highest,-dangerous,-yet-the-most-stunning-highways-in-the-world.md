@@ -13,5 +13,3 @@ We chose to ride on this marvelous Himalayan road, which starts at Manali and en
 
 If this route is so risky, then why did we go for it? Call it passion for adventure, love for nature, or call it going into the unknown to search within, or simply call it a way to deal with mid life crisis.
 
-
-***
